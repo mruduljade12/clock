@@ -1,0 +1,23 @@
+{
+  "name": "modern-clock",
+  "version": "1.0.0",
+  "main": "clock.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mruduljade12/clock.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mruduljade12/clock/issues"
+  },
+  "homepage": "https://github.com/mruduljade12/clock#readme",
+  "description": "",
+  "dependencies": {
+    "node": "^26.3.0"
+  }
+}
